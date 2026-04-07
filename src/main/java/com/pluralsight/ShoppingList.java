@@ -12,6 +12,7 @@ public class ShoppingList {
         System.out.println("Beans");
         System.out.println("Rice");
         System.out.println("Pudding");
+        System.out.println("Pudding");
     }
 
 }
